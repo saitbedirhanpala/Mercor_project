@@ -1,0 +1,12 @@
+User-agent: *
+Allow: /
+
+# Block CMS routes from search engines
+Disallow: /internal-cms-dashboard-2024/
+Disallow: /api/cms/
+
+# Block admin routes
+Disallow: /admin/
+
+# Optional: Sitemap location (add when you create one)
+# Sitemap: https://yourdomain.com/sitemap.xml
